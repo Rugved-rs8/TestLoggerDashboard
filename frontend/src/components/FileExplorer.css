@@ -1,0 +1,42 @@
+.fe-container{ font-family: 'Segoe UI, Tahoma, sans-serif'; height:100vh; display:flex; flex-direction:column; background:#f3f3f3; }
+.fe-topbar{ display:flex; align-items:center; justify-content:space-between; padding:8px 12px; background:#fff; border-bottom:1px solid #ddd; }
+.fe-path-and-controls{ display:flex; align-items:center; gap:8px; }
+.fe-icon-button{ border:none; background:transparent; padding:6px; cursor:pointer; font-size:16px; }
+.fe-breadcrumbs{ padding-left:8px; color:#333; }
+.fe-crumb{ cursor:pointer; }
+.fe-actions{ display:flex; align-items:center; gap:8px; }
+.fe-main{ display:flex; flex:1; overflow:hidden; }
+.fe-sidebar{ width:220px; border-right:1px solid #ddd; background:#fff; padding:12px; overflow-y:auto; }
+.fe-content{ flex:1; padding:12px; overflow-y:auto; }
+.fe-sidebar-section{ margin-bottom:12px; }
+.fe-left-list{ list-style:none; padding:0; margin:0; }
+.fe-left-item{ padding:6px 8px; cursor:pointer; border-radius:4px; }
+.fe-loading{ padding:12px; }
+.fe-error{ padding:12px; color:white; background:#c0392b; }
+.fe-empty{ padding:12px; color:#777; }
+.fe-list-view{ display:flex; flex-direction:column; gap:8px; }
+.fe-grid-view{ display:grid; grid-template-columns:repeat(auto-fill, minmax(160px, 1fr)); gap:12px; }
+.fe-list-item{ display:flex; align-items:center; gap:12px; padding:10px; background:#fff; border:1px solid #e6e6e6; border-radius:6px; cursor:default; }
+.fe-grid-item{ display:flex; flex-direction:column; align-items:center; padding:12px; background:#fff; border:1px solid #e6e6e6; border-radius:6px; cursor:default; width:100%; max-width:100%; box-sizing:border-box; }
+.fe-item-icon{ font-size:28px; }
+.fe-item-meta{ flex:1; min-width:0; width:100%; text-align:center; }
+.fe-item-name{ font-size:14px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.fe-item-sub{ font-size:12px; color:#666; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+
+/* List items get left-aligned text */
+.fe-list-item .fe-item-meta { text-align:left; max-width:calc(100% - 80px); padding-right:8px; }
+
+/* Ensure grid items have text stay within */
+.fe-grid-item .fe-item-meta {
+  padding:0 8px;
+  box-sizing:border-box;
+}
+
+.fe-small-button{ border:none; background:transparent; cursor:pointer; font-size:18px; }
+.fe-context-menu{ position:fixed; background:#fff; border:1px solid #ccc; border-radius:4px; box-shadow:0 4px 12px rgba(0,0,0,0.1); z-index:1000; }
+.fe-context-row{ padding:8px 12px; cursor:pointer; }
+.fe-modal-overlay{ position:fixed; top:0; right:0; bottom:0; left:0; background:rgba(0,0,0,0.4); display:flex; align-items:center; justify-content:center; z-index:1000; }
+.fe-modal{ width:80%; max-height:80%; background:#fff; border-radius:8px; overflow:hidden; display:flex; flex-direction:column; }
+.fe-modal-header{ display:flex; align-items:center; justify-content:space-between; padding:12px; border-bottom:1px solid #eee; }
+.fe-modal-body{ padding:12px; overflow:auto; white-space:pre-wrap; background:#0f0f0f; color:#e6e6e6; flex:1; margin:0; }
+.fe-modal-footer{ padding:12px; border-top:1px solid #eee; text-align:right; }
